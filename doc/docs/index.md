@@ -6,7 +6,7 @@ The PPK measures current consumption for a connected Nordic Development Kit or a
 
 !!! note "Note"
 
-    For known issues, such as measurements stopping during long sessions on Linux, see [Troubleshooting](troubleshooting.md).
+    For known issues, such as measurements stopping during long sessions, see [Troubleshooting](troubleshooting.md).
 
 ## Installing the Power Profiler app
 
