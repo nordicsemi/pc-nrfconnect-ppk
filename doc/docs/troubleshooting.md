@@ -41,6 +41,8 @@ This is a known issue and is not planned to be fixed.
 
 To work around the issue on Linux, split the measurement into shorter sessions and save each session before starting the next one.
 
+This issue does not occur on Windows.
+
 !!! note "Note"
 
     This issue also affected macOS in Power Profiler app v4.3.1 and earlier.
