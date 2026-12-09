@@ -2,6 +2,9 @@ tool:
 - name: Power Profiler app
   link: true
 sections:
+- name: December 2026
+  entries:
+  - "Added a [known issue](./troubleshooting.md#measurement-stops-after-a-long-time-on-linux) about measurements stopping during long sessions on Linux to the [Troubleshooting](./troubleshooting.md) page."
 - name: January 2026
   entries:
   - "Renamed the Home page to [Get started](./index.md)."
