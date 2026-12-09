@@ -33,14 +33,13 @@ Your DUT may have a power consumption that is close to a switching point causing
 
 Avoid using Universal Serial Bus (USB) hubs and docking stations. Data plotting may consume a lot of CPU resources after some time, so ensure that sufficient resources are available.
 
-## Measurement stops after a long time on Linux
+## Measurement stops after a long time
 
 On Linux, the Power Profiler app can stop receiving data from the PPK2 after measuring for an extended period of time.
 The app does not report an error when this happens.
 This is a known issue and is not planned to be fixed.
 
-To work around the issue, run long measurements on Windows.
-If you must use Linux, split the measurement into shorter sessions and save each session before starting the next one.
+To work around the issue on Linux, split the measurement into shorter sessions and save each session before starting the next one.
 
 !!! note "Note"
 
