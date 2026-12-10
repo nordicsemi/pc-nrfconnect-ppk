@@ -35,18 +35,17 @@ Avoid using Universal Serial Bus (USB) hubs and docking stations. Data plotting 
 
 ## Measurement stops after a long time
 
-On Linux, the Power Profiler app can stop receiving data from the PPK2 after measuring for an extended period of time.
+The Power Profiler app can stop receiving data from the PPK2 after measuring for an extended period of time.
 The app does not report an error when this happens.
-This is a known issue and is not planned to be fixed.
 
-To work around the issue on Linux, split the measurement into shorter sessions and save each session before starting the next one.
+This issue is affecting the following operating systems:
+
+- Linux in all app versions - This is a known issue and is not planned to be fixed.
+- macOS in Power Profiler app v4.3.1 and earlier - This issue has been fixed on macOS in the app v4.4.0 and later.
 
 This issue does not occur on Windows.
 
-!!! note "Note"
-
-    This issue also affected macOS in Power Profiler app v4.3.1 and earlier.
-    It is fixed in v4.4.0 and later.
+To work around the issue on Linux (and on macOS in older app versions), split the measurement into shorter sessions and save each session before starting the next one.
 
 ## PPK2 not measuring anything
 
