@@ -4,6 +4,10 @@ The Power Profiler app in nRF Connect for Desktop lets you communicate with the 
 
 The PPK measures current consumption for a connected Nordic Development Kit or any external board. It gives a detailed picture of the current profile for the user application.
 
+!!! note "Note"
+
+    For known issues, such as measurements stopping during long sessions, see [Troubleshooting](troubleshooting.md).
+
 ## Installing the Power Profiler app
 
 For installation instructions, see [Installing nRF Connect for Desktop apps](https://docs.nordicsemi.com/bundle/nrf-connect-desktop/page/installing_apps.html).
